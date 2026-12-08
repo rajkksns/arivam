@@ -1,0 +1,247 @@
+.wg-brandkit-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 110;
+  background-color: rgba(8, 16, 28, 0.78);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.wg-brandkit-dialog {
+  width: 100%;
+  max-width: 920px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background-color: var(--oat-100);
+  color: var(--blackberry);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--blackberry-border);
+  box-shadow: var(--shadow-elevated);
+  padding: 28px 32px;
+}
+
+.wg-brandkit-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--blackberry-border);
+}
+
+.wg-brandkit-header h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.wg-brandkit-etymology {
+  margin-top: 6px;
+  font-size: 0.95rem;
+  color: var(--blackberry-ink-muted);
+}
+
+.wg-brandkit-close {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-xxsm);
+  border: 1px solid var(--blackberry-border);
+  background: transparent;
+  color: var(--blackberry);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.wg-brandkit-close:hover {
+  background-color: rgba(14, 26, 43, 0.08);
+}
+
+.wg-brandkit-body {
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.wg-brandkit-lockups {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.wg-lockup-card {
+  border-radius: var(--radius-rg);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border: 1px solid var(--blackberry-border);
+}
+
+.wg-lockup-card.is-dark {
+  background-color: var(--blackberry);
+  color: var(--oat);
+}
+
+.wg-lockup-card.is-light {
+  background-color: var(--oat);
+  color: var(--blackberry);
+}
+
+.wg-lockup-meta {
+  font-size: 0.8125rem;
+  opacity: 0.82;
+}
+
+.wg-brandkit-split {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.wg-anatomy-panel {
+  background-color: var(--oat);
+  border: 1px solid var(--blackberry-border);
+  border-radius: var(--radius-rg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.wg-anatomy-panel h3 {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.wg-anatomy-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.wg-anatomy-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.9rem;
+}
+
+.wg-anatomy-list p {
+  margin-top: 2px;
+  font-size: 0.84rem;
+  color: var(--blackberry-ink-muted);
+}
+
+.wg-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.wg-dot.is-teal {
+  background-color: var(--peacock-teal);
+}
+.wg-dot.is-saffron {
+  background-color: var(--saffron-glow);
+}
+.wg-dot.is-gold {
+  background-color: #d9a700;
+}
+
+.wg-palette-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: auto;
+}
+
+.wg-swatch-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: var(--radius-xxsm);
+  background-color: var(--oat-100);
+  border: 1px solid var(--blackberry-border);
+}
+
+.wg-swatch-chip {
+  width: 24px;
+  height: 24px;
+  border-radius: 5px;
+  border: 1px solid rgba(14, 26, 43, 0.2);
+  flex-shrink: 0;
+}
+
+.wg-swatch-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.wg-swatch-info strong {
+  font-size: 0.72rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.wg-swatch-info span {
+  font-size: 0.68rem;
+  color: var(--blackberry-ink-muted);
+}
+
+.wg-poster-panel {
+  border-radius: var(--radius-rg);
+  overflow: hidden;
+  border: 1px solid var(--blackberry-border);
+  background-color: var(--blackberry);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wg-poster-panel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wg-brandkit-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.wg-canva-btn {
+  border: 1px solid var(--blackberry-border-strong);
+}
+
+@media (max-width: 767px) {
+  .wg-brandkit-dialog {
+    padding: 20px;
+  }
+
+  .wg-brandkit-lockups,
+  .wg-brandkit-split {
+    grid-template-columns: 1fr;
+  }
+
+  .wg-palette-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,138 @@
+.wg-students-section {
+  padding: 96px 0 100px;
+  overflow: hidden;
+}
+
+.wg-students-heading {
+  text-align: center;
+  color: var(--blackberry);
+  margin-bottom: 56px;
+}
+
+.wg-students-heading em {
+  font-style: italic;
+}
+
+.wg-students-carousel {
+  position: relative;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 12px 0;
+}
+
+.wg-students-track {
+  display: grid;
+  grid-template-columns: 0.72fr 1.25fr 0.72fr;
+  align-items: center;
+  justify-items: center;
+  gap: 36px;
+  padding: 20px 16px;
+  overflow: hidden;
+}
+
+.wg-student-slide {
+  margin: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  transition: transform 0.35s var(--ease-out-expo), opacity 0.35s ease;
+}
+
+.wg-student-slide img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+}
+
+.wg-student-slide.is-left {
+  transform: translateX(-18%) scale(0.92);
+  opacity: 0.92;
+}
+
+.wg-student-slide.is-center {
+  transform: scale(1.02);
+}
+
+.wg-student-slide.is-right {
+  transform: translateX(18%) scale(0.92);
+  opacity: 0.92;
+}
+
+.wg-students-fade {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 120px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.wg-students-fade--left {
+  left: 0;
+  background: linear-gradient(90deg, var(--oat) 15%, rgba(243, 239, 218, 0) 100%);
+}
+
+.wg-students-fade--right {
+  right: 0;
+  background: linear-gradient(270deg, var(--oat) 15%, rgba(243, 239, 218, 0) 100%);
+}
+
+.wg-carousel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-xxsm);
+  border: 1px solid var(--blackberry-border);
+  background-color: var(--oat-100);
+  color: var(--blackberry);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--shadow-card);
+  transition: background-color 0.18s ease, transform 0.18s var(--ease-out-expo);
+}
+
+.wg-carousel-arrow:hover {
+  background-color: var(--oat-hover);
+  transform: translateY(-50%) scale(1.04);
+}
+
+.wg-carousel-arrow--left {
+  left: 36px;
+}
+
+.wg-carousel-arrow--right {
+  right: 36px;
+}
+
+@media (max-width: 767px) {
+  .wg-students-section {
+    padding: 72px 0;
+  }
+
+  .wg-students-track {
+    grid-template-columns: 1fr;
+    padding: 0 24px;
+  }
+
+  .wg-student-slide.is-left,
+  .wg-student-slide.is-right {
+    display: none;
+  }
+
+  .wg-students-fade {
+    display: none;
+  }
+
+  .wg-carousel-arrow--left {
+    left: 12px;
+  }
+
+  .wg-carousel-arrow--right {
+    right: 12px;
+  }
+}

@@ -1,0 +1,72 @@
+:root {
+  /* Typography */
+  --font-primary: "DM Sans", "Noto Sans Tamil", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-handwriting: "Kalam", cursive, sans-serif;
+
+  /* Arivam Neo-Indic Design System Palette */
+  /* Primary Dark: Midnight Mysore Indigo */
+  --blackberry: #0e1a2b;
+  --blackberry-hover: #182b44;
+  --blackberry-deep: #08101c;
+  --blackberry-ink-muted: rgba(14, 26, 43, 0.78);
+  --blackberry-border: rgba(14, 26, 43, 0.13);
+  --blackberry-border-strong: rgba(14, 26, 43, 0.24);
+
+  /* Primary Light: Palm-Leaf Sandstone & Ivory */
+  --oat: #f6f2e6;
+  --oat-secondary: rgba(246, 242, 230, 0.84);
+  --oat-muted: rgba(246, 242, 230, 0.66);
+  --oat-100: #fcfaf3;
+  --oat-pill: #eae3cf;
+  --oat-hover: #e2d8be;
+  --oat-pressed: #d5c7a3;
+  --oat-border: rgba(246, 242, 230, 0.15);
+
+  /* Primary Accent: Kumkum Vermilion (5.10:1 on white, 4.56:1 on #F6F2E6) */
+  --magenta: #c93b14;
+  --magenta-hover: #e0481d;
+  --magenta-pressed: #a82f0e;
+  --magenta-100: #ffe4d6;
+  --magenta-800: #9f2d0d;
+
+  /* Luminous Accents (Dark surface highlights & Kolam nodes) */
+  --saffron-glow: #ff6b2b;
+  --turmeric: #f3df6d;
+  --peacock-teal: #14b8a6;
+  --peacock-deep: #0f766e;
+
+  /* Secondary Card & Subject Pastels */
+  --yellow: #f3df6d;
+  --yellow-200: #f9efb0;
+  --yellow-100: #fdf8d7;
+  --peach: #ffb98a;
+  --peach-100: #ffe9da;
+  --lavender: #c9bdf2;
+  --lavender-100: #ede8fb;
+  --aqua: #8be4d8;
+  --aqua-100: #d9f6f2;
+  --orange: #ff6b2b;
+  --green: #15803d;
+
+  /* Layout & Containers */
+  --container-large: 80rem; /* 1280px */
+  --container-medium: 77.5rem; /* 1240px */
+  --container-small: 75rem; /* 1200px */
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-xxsm: 6px;
+  --radius-xsm: 8px;
+  --radius-sm: 10px;
+  --radius-rg: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* Motion & Shadows */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --shadow-card: 0 8px 24px -6px rgba(8, 16, 28, 0.14), 0 2px 8px -2px rgba(8, 16, 28, 0.08);
+  --shadow-elevated: 0 24px 56px -12px rgba(8, 16, 28, 0.42), 0 8px 20px -6px rgba(8, 16, 28, 0.22);
+  --shadow-btn: 0 2px 6px rgba(8, 16, 28, 0.18);
+}

@@ -1,0 +1,138 @@
+.wg-fit-section {
+  padding: 100px 0 92px;
+}
+
+.wg-fit-heading {
+  text-align: center;
+  color: var(--oat);
+  margin-bottom: 52px;
+}
+
+.wg-fit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.wg-fit-card {
+  background-color: var(--oat-100);
+  color: var(--blackberry);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: var(--shadow-card);
+}
+
+.wg-fit-copy {
+  padding: 36px 36px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.wg-fit-copy p {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--blackberry-ink-muted);
+}
+
+.wg-fit-media {
+  padding: 0 24px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.wg-fit-media img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-xsm) var(--radius-xsm) 0 0;
+}
+
+.wg-fit-divider {
+  height: 1px;
+  background-color: var(--oat-border);
+  margin: 72px 0;
+}
+
+.wg-privacy-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.wg-privacy-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.wg-privacy-title {
+  color: var(--oat);
+}
+
+.wg-privacy-copy p {
+  font-size: 1.03125rem;
+  line-height: 1.52;
+  color: var(--oat-secondary);
+}
+
+.wg-privacy-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.wg-privacy-visual img {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  border-radius: var(--radius-md);
+}
+
+.wg-trust-strip {
+  margin-top: 64px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  align-items: stretch;
+  gap: 14px;
+}
+
+.wg-trust-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+.wg-trust-logo img {
+  max-height: 76px;
+  width: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 991px) {
+  .wg-fit-section {
+    padding: 72px 0;
+  }
+
+  .wg-fit-grid,
+  .wg-privacy-split {
+    grid-template-columns: 1fr;
+  }
+
+  .wg-trust-strip {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+}
+
+@media (max-width: 560px) {
+  .wg-trust-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,320 @@
+.wg-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background-color: rgba(25, 6, 17, 0.68);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.wg-modal-dialog {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  background-color: var(--oat-100);
+  color: var(--blackberry);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--blackberry-border);
+  padding: 32px 28px 28px;
+  box-shadow: var(--shadow-elevated);
+  animation: modalPop 0.2s var(--ease-out-expo);
+}
+
+@keyframes modalPop {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.wg-modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-xxsm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--blackberry);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.wg-modal-close:hover {
+  background-color: rgba(59, 20, 42, 0.08);
+}
+
+.wg-modal-form,
+.wg-modal-done {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.wg-modal-form h2,
+.wg-modal-done h2 {
+  font-size: 1.625rem;
+  font-weight: 700;
+  line-height: 1.15;
+  padding-right: 36px;
+}
+
+.wg-modal-sub,
+.wg-modal-done p {
+  font-size: 0.95rem;
+  line-height: 1.48;
+  color: var(--blackberry-ink-muted);
+}
+
+.wg-modal-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.wg-modal-field label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--blackberry);
+}
+
+.wg-modal-field input {
+  height: 46px;
+  padding: 0 14px;
+  border-radius: var(--radius-xsm);
+  border: 1px solid var(--blackberry-border-strong);
+  background-color: #ffffff;
+  color: var(--blackberry);
+  font-size: 1rem;
+}
+
+.wg-modal-actions {
+  margin-top: 4px;
+}
+
+/* Curriculum Library Explorer Modal */
+.wg-modal-dialog--wide {
+  max-width: 660px;
+  max-height: 86vh;
+  overflow-y: auto;
+}
+
+.wg-lib-explorer {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.wg-lib-header h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.18;
+  padding-right: 40px;
+  margin-bottom: 6px;
+}
+
+.wg-lib-searchbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px 6px 14px;
+  background-color: #ffffff;
+  border: 1.5px solid var(--blackberry-border-strong);
+  border-radius: var(--radius-sm);
+}
+
+.wg-lib-search-icon {
+  color: var(--blackberry-ink-muted);
+  display: inline-flex;
+  flex-shrink: 0;
+}
+
+.wg-lib-searchbar input {
+  flex: 1;
+  min-width: 0;
+  height: 36px;
+  border: none;
+  background: transparent;
+  color: var(--blackberry);
+  font-size: 0.96rem;
+  font-weight: 500;
+  outline: none;
+}
+
+.wg-lib-clear-btn {
+  min-height: 34px;
+  padding: 0 12px;
+  border-radius: var(--radius-xxsm);
+  border: 1px solid var(--blackberry-border);
+  background-color: var(--oat);
+  color: var(--blackberry);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.wg-lib-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 0.82rem;
+  color: var(--blackberry-ink-muted);
+}
+
+.wg-lib-quick-chips {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.wg-lib-chip {
+  min-height: 30px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--blackberry-border);
+  background-color: #ffffff;
+  color: var(--blackberry);
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.wg-lib-chip.is-active,
+.wg-lib-chip:hover {
+  background-color: var(--blackberry);
+  border-color: var(--blackberry);
+  color: var(--oat);
+}
+
+.wg-lib-results {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.wg-lib-card {
+  background-color: #ffffff;
+  border: 1px solid var(--blackberry-border);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.wg-lib-card-main {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.wg-lib-card-tags {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.wg-lib-board,
+.wg-lib-class,
+.wg-lib-scan,
+.wg-lib-pill-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  width: fit-content;
+}
+
+.wg-lib-board,
+.wg-lib-pill-top {
+  background-color: var(--blackberry);
+  color: var(--oat);
+}
+
+.wg-lib-class {
+  background-color: var(--yellow-100);
+  color: var(--blackberry);
+  border: 1px solid rgba(14, 26, 43, 0.14);
+}
+
+.wg-lib-scan {
+  background-color: var(--aqua-100);
+  color: var(--peacock-deep);
+}
+
+.wg-lib-card-main h3 {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--blackberry);
+  line-height: 1.28;
+}
+
+.wg-lib-card-meta {
+  font-size: 0.78rem;
+  color: var(--blackberry-ink-muted);
+}
+
+.wg-lib-launch-btn {
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: var(--radius-xsm);
+  border: 1px solid var(--magenta);
+  background-color: var(--magenta);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.wg-lib-launch-btn:hover {
+  background-color: var(--magenta-hover);
+}
+
+.wg-lib-empty {
+  padding: 20px;
+  border-radius: var(--radius-sm);
+  border: 1px dashed var(--blackberry-border-strong);
+  background-color: #ffffff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.wg-lib-preview-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 560px) {
+  .wg-lib-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

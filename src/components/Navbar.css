@@ -1,0 +1,334 @@
+.wg-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  width: 100%;
+  background-color: var(--blackberry);
+  border-bottom: 1px solid rgba(246, 242, 230, 0.09);
+}
+
+.wg-navbar-inner {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.wg-nav-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-shrink: 0;
+}
+
+.wg-brand-link {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.wg-desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.wg-nav-dd-wrapper {
+  position: relative;
+}
+
+.wg-nav-trigger,
+.wg-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 38px;
+  padding: 0 9px;
+  border-radius: var(--radius-xxsm);
+  border: none;
+  background: transparent;
+  color: var(--oat);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.wg-nav-trigger:hover,
+.wg-nav-trigger.is-open,
+.wg-nav-link:hover {
+  background-color: rgba(246, 242, 230, 0.12);
+}
+
+.wg-nav-brand-studio-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  margin-left: 4px;
+  padding: 0 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(243, 223, 109, 0.36);
+  background-color: rgba(255, 107, 43, 0.14);
+  color: var(--turmeric);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.wg-nav-brand-studio-btn:hover {
+  background-color: rgba(255, 107, 43, 0.25);
+  border-color: var(--turmeric);
+}
+
+.wg-chevron {
+  transition: transform 0.2s var(--ease-out-expo);
+  opacity: 0.85;
+}
+
+.wg-chevron.is-rotated {
+  transform: rotate(180deg);
+}
+
+/* Mega Dropdown Card */
+.wg-dd-panel {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 0;
+  min-width: 560px;
+  background-color: var(--oat);
+  color: var(--blackberry);
+  border-radius: var(--radius-rg);
+  padding: 10px;
+  box-shadow: var(--shadow-elevated);
+  border: 1px solid var(--blackberry-border);
+  z-index: 70;
+  animation: ddReveal 0.18s var(--ease-out-expo);
+}
+
+.wg-dd-panel::before {
+  content: "";
+  position: absolute;
+  top: -16px;
+  left: 0;
+  right: 0;
+  height: 16px;
+}
+
+.wg-dd-panel.has-nested {
+  min-width: 820px;
+}
+
+.wg-dd-panel--wide {
+  min-width: 780px;
+}
+
+@keyframes ddReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.wg-dd-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(240px, 1fr));
+  gap: 8px;
+}
+
+.wg-dd-panel.has-nested .wg-dd-grid,
+.wg-dd-grid--3 {
+  grid-template-columns: repeat(3, minmax(230px, 1fr));
+}
+
+.nav-dd-col {
+  border: 1px solid var(--blackberry-border);
+  border-radius: var(--radius-xsm);
+  padding: 18px 20px;
+  background-color: rgba(252, 250, 243, 0.55);
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-dd-overline {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--magenta);
+  margin-bottom: 10px;
+}
+
+.nav-dd-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.nav-dd-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 9px 10px;
+  border-radius: var(--radius-xxsm);
+  border: none;
+  background: transparent;
+  color: var(--blackberry);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.nav-dd-item:hover,
+.nav-dd-nested-trigger.is-active {
+  background-color: rgba(14, 26, 43, 0.08);
+}
+
+.nav-dd-divider {
+  height: 1px;
+  background-color: var(--blackberry-border);
+  margin: 14px 0;
+}
+
+.wg-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.wg-nav-action-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 0 9px;
+  background: transparent;
+  border: none;
+  color: var(--oat);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: var(--radius-xxsm);
+  white-space: nowrap;
+  transition: background-color 0.16s ease;
+}
+
+.wg-nav-action-link:hover {
+  background-color: rgba(246, 242, 230, 0.12);
+}
+
+.wg-nav-sep {
+  width: 1px;
+  height: 22px;
+  background-color: rgba(246, 242, 230, 0.24);
+  margin: 0 2px;
+}
+
+.wg-nav-cta {
+  min-height: 38px;
+  padding: 8px 15px;
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.wg-nav-backdrop {
+  position: fixed;
+  inset: 70px 0 0 0;
+  z-index: 50;
+  background-color: rgba(8, 16, 28, 0.48);
+  backdrop-filter: blur(8px);
+}
+
+.wg-mobile-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  border: 1px solid rgba(246, 242, 230, 0.18);
+  border-radius: var(--radius-xxsm);
+  color: var(--oat);
+  cursor: pointer;
+}
+
+.wg-mobile-drawer {
+  display: none;
+  background-color: var(--blackberry-deep);
+  border-top: 1px solid var(--oat-border);
+  padding: 20px;
+  max-height: calc(100vh - 70px);
+  overflow-y: auto;
+}
+
+@media (max-width: 1180px) {
+  .wg-desktop-nav,
+  .wg-hide-tablet {
+    display: none !important;
+  }
+
+  .wg-mobile-toggle {
+    display: inline-flex;
+  }
+
+  .wg-mobile-drawer {
+    display: block;
+  }
+}
+
+.wg-mobile-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wg-mobile-acc-btn,
+.wg-mobile-direct-link {
+  width: 100%;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  background-color: rgba(246, 242, 230, 0.06);
+  border: 1px solid var(--oat-border);
+  border-radius: var(--radius-xsm);
+  color: var(--oat);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  text-align: left;
+}
+
+.wg-mobile-acc-body {
+  display: flex;
+  flex-direction: column;
+  padding: 6px 12px 10px;
+  gap: 4px;
+}
+
+.wg-mobile-sublink {
+  padding: 10px 8px;
+  color: var(--oat-secondary);
+  font-size: 0.9375rem;
+}
+
+.wg-mobile-cta-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}

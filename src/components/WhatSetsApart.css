@@ -1,0 +1,182 @@
+.wg-apart-section {
+  padding: 108px 0 96px;
+}
+
+.wg-apart-heading {
+  text-align: center;
+  color: var(--oat);
+  margin-bottom: 60px;
+}
+
+.wg-apart-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.wg-apart-card {
+  border-radius: var(--radius-lg);
+  padding: 44px;
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  align-items: center;
+  gap: 44px;
+  color: var(--blackberry);
+  box-shadow: var(--shadow-card);
+}
+
+.wg-apart-card--oat {
+  background-color: var(--oat);
+}
+
+.wg-apart-card--yellow {
+  background-color: var(--yellow-200);
+}
+
+.wg-apart-card--pink {
+  background-color: var(--magenta-100);
+}
+
+.wg-apart-text-col {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.wg-apart-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.wg-apart-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 1rem;
+  line-height: 1.48;
+  color: var(--blackberry-ink-muted);
+}
+
+.wg-apart-icon {
+  margin-top: 2px;
+  color: var(--blackberry);
+  flex-shrink: 0;
+}
+
+.wg-apart-desc {
+  font-size: 1.03125rem;
+  line-height: 1.52;
+  color: var(--blackberry-ink-muted);
+}
+
+.wg-apart-visual-col {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wg-apart-visual-col img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+}
+
+/* WCAG Badge Container */
+.wg-wcag-box {
+  margin-top: 6px;
+  background-color: var(--yellow-100);
+  border: 1px solid rgba(59, 20, 42, 0.1);
+  border-radius: var(--radius-rg);
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--blackberry);
+}
+
+.wg-wcag-badge {
+  height: 58px;
+  width: auto;
+  flex-shrink: 0;
+}
+
+/* Altoona Embedded Case Study */
+.wg-altoona-card {
+  margin-top: 6px;
+  background-color: var(--oat-100);
+  border: 1px solid var(--blackberry-border);
+  border-radius: var(--radius-rg);
+  padding: 18px;
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  align-items: center;
+  gap: 16px;
+}
+
+.wg-altoona-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wg-altoona-copy h4 {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.28;
+  color: var(--blackberry);
+}
+
+.wg-altoona-thumb {
+  border-radius: var(--radius-xsm);
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+}
+
+.wg-altoona-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wg-apart-bottom-cta {
+  margin-top: 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 28px;
+}
+
+.wg-apart-stat-heading {
+  color: var(--oat);
+  max-width: 720px;
+}
+
+@media (max-width: 991px) {
+  .wg-apart-section {
+    padding: 72px 0;
+  }
+
+  .wg-apart-card {
+    grid-template-columns: 1fr;
+    padding: 28px 22px;
+    gap: 28px;
+  }
+
+  .wg-apart-card--yellow .wg-apart-visual-col {
+    order: 2;
+  }
+
+  .wg-altoona-card {
+    grid-template-columns: 1fr;
+  }
+}

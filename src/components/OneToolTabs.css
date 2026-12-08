@@ -1,0 +1,131 @@
+.wg-onetool-section {
+  padding: 96px 0 88px;
+}
+
+.wg-onetool-heading {
+  text-align: center;
+  color: var(--blackberry);
+}
+
+.wg-magenta-em {
+  color: var(--magenta);
+  font-style: italic;
+}
+
+.wg-tabs-bar {
+  margin-top: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.wg-tab-pill {
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: var(--radius-xsm);
+  border: 1px solid rgba(59, 20, 42, 0.08);
+  background-color: var(--oat-pill);
+  color: var(--blackberry-hover);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s var(--ease-out-expo);
+}
+
+.wg-tab-pill:hover:not(.is-active) {
+  background-color: var(--oat-hover);
+  color: var(--blackberry);
+}
+
+.wg-tab-pill.is-active {
+  background-color: var(--blackberry);
+  border-color: var(--blackberry);
+  color: var(--oat);
+}
+
+.wg-tab-panel {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  animation: tabFadeIn 0.24s var(--ease-out-expo);
+}
+
+@keyframes tabFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.wg-tab-row {
+  display: grid;
+  gap: 20px;
+}
+
+.wg-tab-row--top {
+  grid-template-columns: 1.5fr 0.95fr;
+}
+
+.wg-tab-row--bottom {
+  grid-template-columns: 0.95fr 1.5fr;
+}
+
+.wg-tab-card {
+  background-color: var(--oat-100);
+  border: 1px solid var(--blackberry-border);
+  border-radius: var(--radius-md);
+  padding: 28px 28px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(59, 20, 42, 0.04);
+}
+
+.wg-tab-caption {
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.32;
+  color: var(--blackberry);
+  max-width: 440px;
+}
+
+.wg-tab-visual {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.wg-tab-visual img {
+  width: 100%;
+  height: auto;
+  max-height: 290px;
+  object-fit: contain;
+  border-radius: var(--radius-xsm);
+}
+
+.wg-trust-case-wrap {
+  margin-top: 40px;
+}
+
+@media (max-width: 991px) {
+  .wg-onetool-section {
+    padding: 72px 0;
+  }
+
+  .wg-tab-row--top,
+  .wg-tab-row--bottom {
+    grid-template-columns: 1fr;
+  }
+}

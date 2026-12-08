@@ -1,0 +1,62 @@
+.wg-lang-picker {
+  position: fixed;
+  bottom: 15px;
+  right: 15px;
+  z-index: 55;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.wg-lang-trigger {
+  min-height: 38px;
+  padding: 6px 14px;
+  border-radius: var(--radius-xs);
+  border: 1px solid rgba(59, 20, 42, 0.18);
+  background-color: #ffffff;
+  color: #374151;
+  font-size: 0.875rem;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(38, 11, 26, 0.18);
+}
+
+.wg-lang-trigger:hover {
+  background-color: var(--oat-100);
+}
+
+.wg-lang-menu {
+  list-style: none;
+  margin: 0;
+  padding: 6px;
+  min-width: 156px;
+  background-color: #ffffff;
+  border: 1px solid rgba(59, 20, 42, 0.16);
+  border-radius: var(--radius-xsm);
+  box-shadow: var(--shadow-elevated);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.wg-lang-opt {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: var(--radius-xs);
+  border: none;
+  background: transparent;
+  color: var(--blackberry);
+  font-size: 0.875rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.wg-lang-opt:hover,
+.wg-lang-opt.is-selected {
+  background-color: var(--oat);
+  font-weight: 600;
+}

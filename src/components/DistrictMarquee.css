@@ -1,0 +1,94 @@
+.wg-marquee-section {
+  padding: 20px 0 64px;
+  overflow: hidden;
+}
+
+.wg-marquee-viewport {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.wg-marquee-fade {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 110px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.wg-marquee-fade--left {
+  left: 0;
+  background: linear-gradient(90deg, var(--oat) 0%, rgba(243, 239, 218, 0) 100%);
+}
+
+.wg-marquee-fade--right {
+  right: 0;
+  background: linear-gradient(270deg, var(--oat) 0%, rgba(243, 239, 218, 0) 100%);
+}
+
+.wg-marquee-scroller {
+  display: flex;
+  width: max-content;
+  animation: wgMarqueeScroll 38s linear infinite;
+}
+
+.wg-marquee-viewport:hover .wg-marquee-scroller {
+  animation-play-state: paused;
+}
+
+@keyframes wgMarqueeScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.wg-marquee-track {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-right: 20px;
+}
+
+.wg-marquee-tile {
+  width: 144px;
+  height: 114px;
+  flex-shrink: 0;
+  background-color: var(--oat-100);
+  border: 1px solid var(--blackberry-border);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wg-marquee-tile img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wg-marquee-scroller {
+    animation: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    padding: 0 20px;
+  }
+
+  .wg-marquee-track[aria-hidden="true"] {
+    display: none;
+  }
+
+  .wg-marquee-track {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-right: 0;
+  }
+}

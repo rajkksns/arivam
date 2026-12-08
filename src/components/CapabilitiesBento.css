@@ -1,0 +1,256 @@
+.wg-bento-section {
+  padding: 56px 0 88px;
+}
+
+.wg-bento-heading {
+  text-align: center;
+  color: var(--blackberry);
+  margin-bottom: 52px;
+}
+
+.wg-bento-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.wg-bento-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.wg-bento-card {
+  background-color: var(--oat-100);
+  border: 1px solid var(--blackberry-border);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(14, 26, 43, 0.04);
+}
+
+.wg-bento-card--wide {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+}
+
+.wg-bento-copy {
+  padding: 32px 32px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.wg-bento-copy h3 {
+  color: var(--blackberry);
+}
+
+.wg-bento-copy p {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--blackberry-ink-muted);
+}
+
+.wg-bento-copy--wide {
+  padding: 40px 36px;
+}
+
+.wg-btn-as-link {
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.wg-bento-media {
+  padding: 0 20px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-height: 240px;
+}
+
+.wg-bento-media img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: var(--radius-xsm) var(--radius-xsm) 0 0;
+}
+
+.wg-bento-media--wide {
+  padding: 20px 20px 0 0;
+  min-height: 270px;
+  align-self: stretch;
+  align-items: flex-end;
+}
+
+/* Custom Arivam Curriculum Bank UI Card */
+.wg-arivam-bank-mockup {
+  width: 100%;
+  background-color: #ffffff;
+  border: 1px solid var(--blackberry-border);
+  border-bottom: none;
+  border-radius: var(--radius-rg) var(--radius-rg) 0 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 -4px 18px rgba(14, 26, 43, 0.05);
+}
+
+.wg-bank-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.wg-bank-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--blackberry);
+}
+
+.wg-bank-badge svg {
+  color: var(--magenta);
+}
+
+.wg-bank-grade {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  background-color: var(--aqua-100);
+  color: var(--peacock-deep);
+}
+
+.wg-bank-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.wg-bank-tags span {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: var(--radius-xxsm);
+  background-color: var(--oat);
+  color: var(--blackberry-ink-muted);
+}
+
+.wg-bank-tags span.is-active {
+  background-color: var(--blackberry);
+  color: var(--oat);
+}
+
+.wg-bank-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wg-bank-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-xsm);
+  background-color: var(--oat-100);
+  border: 1px solid var(--blackberry-border);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--blackberry);
+}
+
+.wg-bank-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  color: var(--green);
+  flex-shrink: 0;
+}
+
+/* Evidence Feature Container */
+.wg-evidence-block {
+  margin-top: 56px;
+  background-color: var(--blackberry);
+  color: var(--oat);
+  border-radius: var(--radius-lg);
+  padding: 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+  box-shadow: var(--shadow-elevated);
+}
+
+.wg-evidence-top {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 48px;
+}
+
+.wg-evidence-badge-box {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--oat-100);
+}
+
+.wg-evidence-badge-box img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.wg-evidence-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.wg-evidence-title {
+  color: var(--oat);
+}
+
+.wg-evidence-copy p {
+  font-size: 1.03125rem;
+  line-height: 1.52;
+  color: var(--oat-secondary);
+}
+
+.wg-sam-case-study {
+  border-color: rgba(246, 242, 230, 0.16);
+}
+
+.wg-bento-cta-wrap {
+  margin-top: 44px;
+  display: flex;
+  justify-content: center;
+  color: var(--blackberry);
+}
+
+@media (max-width: 991px) {
+  .wg-bento-grid-2,
+  .wg-bento-card--wide,
+  .wg-evidence-top {
+    grid-template-columns: 1fr;
+  }
+
+  .wg-bento-media--wide {
+    padding: 0 20px;
+  }
+
+  .wg-evidence-block {
+    padding: 28px 22px;
+  }
+}
